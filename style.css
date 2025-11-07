@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  background-color: #e6f7ff;
+  padding: 20px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.values {
+  background-color: #fffaf0;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+}
+
+.messages {
+  background-color: #f9f0ff;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #d1c4e9;
+}
+
+.messages h3 {
+  color: #6a1b9a;
+}
+
+footer {
+  background-color: #e0e0e0;
+  padding: 10px;
+  font-size: 14px;
+}
